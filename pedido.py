@@ -1,4 +1,3 @@
-
 from receta import RECETAS
 
 
