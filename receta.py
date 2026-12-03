@@ -1,4 +1,3 @@
-
 FPS = 30
 DURACION_SERVICIO = 180          # 3 minutos en segundos
 MAX_FALLOS = 3
