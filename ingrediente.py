@@ -1,13 +1,3 @@
-"""
-Autor: Angel Garcia Olaya. PLG. UC3M
-Desde: 2026-10-21
-Versión: 1.3
-
-Diferencia el sprite del cajón en la cocina del sprite del ingrediente
-suelto (entero y cortado). Los huevos no se pueden cortar.
-"""
-
-
 class Ingrediente:
     """Representa un cajón o un ingrediente con estado entero o cortado."""
 
