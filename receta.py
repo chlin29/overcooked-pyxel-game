@@ -1,10 +1,3 @@
-"""
-Autor: Alumnos UC3M
-Desde: 2026-12-01
-Versión: 1.4
-
-Definición de constantes, tiempos de acción y recetas válidas para Service Rush.
-"""
 
 FPS = 30
 DURACION_SERVICIO = 180          # 3 minutos en segundos
