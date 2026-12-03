@@ -1,13 +1,3 @@
-"""
-Autor: Alumnos UC3M
-Desde: 2026-12-01
-Versión: 2.3
-
-Clase Estacion para gestionar las estaciones interactivas de la cocina:
-- Tablas de cortar con tiempo de corte que bloquea al chef.
-- Batidora y sartén con tiempo de cocción/batido sin bloquear al chef.
-- Pila dinámica de platos limitados.
-"""
 
 import pyxel
 from plato import Plato
