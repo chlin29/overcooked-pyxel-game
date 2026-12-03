@@ -1,11 +1,3 @@
-"""
-Autor: Alumnos UC3M
-Desde: 2026-11-30
-Versión: 1.1
-
-Clase Pedido para representar una comanda activa con su receta, ingredientes
-y tiempo restante.
-"""
 
 from receta import RECETAS
 
