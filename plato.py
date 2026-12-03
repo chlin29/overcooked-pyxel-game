@@ -1,12 +1,4 @@
-"""
-Autor: Alumnos UC3M
-Desde: 2026-11-30
-Versión: 2.6
 
-Clase Plato: admite estado limpio o sucio, hasta 5 ingredientes distintos
-(sin repetir el mismo ingrediente) y recetas terminadas, dibujando
-siempre el plato base debajo con colkey=3.
-"""
 
 import pyxel
 from ingrediente import Ingrediente
