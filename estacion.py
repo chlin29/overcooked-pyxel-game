@@ -1,4 +1,3 @@
-
 import pyxel
 from plato import Plato
 from receta import FPS, TIEMPO_CORTE, TIEMPO_COCCION, RECETAS
