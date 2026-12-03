@@ -1,13 +1,3 @@
-"""
-Autor: Angel Garcia Olaya. PLG. UC3M
-Desde: 2026-10-21
-Versión: 1.6
-
-Gestión del plato en mano, dirección y bloqueo temporal del chef mientras
-realiza acciones como cortar o lavar.
-"""
-
-
 class Chef:
     """Representa a uno de los chefs en su zona de la cocina."""
 
