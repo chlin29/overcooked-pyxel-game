@@ -1,16 +1,4 @@
-"""
-Autor: Profesores de programación. PLG. UC3M
-Desde: 2026-10-21
-Versión: 3.5
 
-Tablero principal completo de Service Rush ajustado a todos los requisitos del proyecto:
-- Incluye y garantiza la casilla de retorno en (128, 160) para el ciclo de platos.
-- Cumple estrictamente las reglas de zonas, platos únicos por encimera, recetas, tiempos
-  y encapsulación mediante atributos privados y propiedades.
-- Implementa todos los extras del Sprint 5: efectos de sonido, pantalla de inicio,
-  fin de nivel con estrellas (1 a 3, nunca 0), ciclo completo de platos limitados
-  (entrega -> retorno -> fregadero Chef 2) y tiempos de corte (bloqueante) y cocción.
-"""
 
 import json
 import random
