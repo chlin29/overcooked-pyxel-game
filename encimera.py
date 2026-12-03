@@ -1,13 +1,3 @@
-"""
-Autor: Alumnos UC3M
-Desde: 2026-12-01
-Versión: 1.6
-
-Clase Encimera para gestionar las superficies fijas de la cocina:
-- Cada encimera libre o superficie de paso contiene como máximo un plato.
-- El mostrador de retorno recibe los platos sucios tras servir un pedido.
-"""
-
 import pyxel
 from plato import Plato
 
