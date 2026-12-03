@@ -1,5 +1,3 @@
-
-
 import pyxel
 from ingrediente import Ingrediente
 
